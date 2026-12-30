@@ -1,0 +1,11 @@
+{
+  "name": "full-stack-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npm --prefix \"Full Stack\" run dev",
+    "build": "npm --prefix \"Full Stack\" run build",
+    "lint": "npm --prefix \"Full Stack\" run lint",
+    "preview": "npm --prefix \"Full Stack\" run preview"
+  }
+}
